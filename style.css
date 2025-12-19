@@ -1,0 +1,161 @@
+h2{
+    color: cadetblue;
+    text-decoration:underline wavy;
+    font-size:150%;
+    /* font-size: 1.5em; 1em = 16bits */
+    font-style:oblique;
+    font-variant: small-caps;
+    /* border-style: dashed;
+    border-color: darkgreen;
+    border-width: 8px; */
+    border: solid darkgreen 8px;
+    border-width: 10px 4px;
+    padding-top: 50px;
+    padding-bottom: 25px;   
+    margin: 50px;
+}
+
+p{
+    font-size: 30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style:italic;
+    font-weight: bolder;
+    color:rgba(2, 135, 252, 0.8);
+}
+
+.A{
+    color: brown;
+    text-decoration: underline;
+    
+}
+
+label{
+    color: crimson;
+}
+
+#lab4{
+    color: teal;
+}
+
+a:link{
+    color: green;
+    text-decoration: none;
+}
+
+a:visited{
+    color: rebeccapurple;
+}
+
+a:hover{
+    color: black;
+    font-size: 22px;
+}
+
+a:active{
+    color: brown;
+    text-decoration: underline;
+}
+
+#dif:link{
+    color:gold;
+}
+#dif:visited{
+    color: coral;
+}
+#dif:hover{
+    color: darkgray;
+    font-size: 30px;
+}
+
+/* ###################################################### */
+
+body{
+    background-color: honeydew;
+    /* background-image: url(ac3f792bdaf4274d1f07f6f91fc7552a.jpg); */
+    /* background-repeat: no-repeat; */
+    /* background-size: cover; */
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    
+}
+
+h3{
+    display: inline;
+}
+
+blockquote{
+    /* visibility: hidden; */
+    display: none;
+}
+
+.overflow{
+    border: solid black 8px;
+    width: 200px;
+    height: 150px;
+    overflow:auto;
+}
+/* .container{
+    background-color: brown;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-flow: row wrap-reverse;
+    text-align: center;
+    height: 300px;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    align-items: center;
+    
+} */
+/* .child1{
+    background: gray;
+    margin: 10px;
+    height: 80px;
+    width: 80px;
+}
+.child2{
+    background: green;
+    margin: 10px;
+    height: 80px;
+    width: 80px;
+} */
+/* .child3{
+    background: yellow;
+    margin: 10px;
+    height: 80px;
+    width: 80px;
+}
+.child4{
+    background: blue;
+    margin: 10px;
+    height: 80px;
+    width: 80px;
+} */
+.container{
+    background-color: brown;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-flow: row wrap-reverse;
+    text-align: center;
+    height: 300px;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    align-items: center;
+    
+}
+
+.container div{
+    width: 100px;
+    height: 100px;
+    color: rgba(255, 255, 255, 40%);
+    background-color: teal;
+    font-size: 24px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
